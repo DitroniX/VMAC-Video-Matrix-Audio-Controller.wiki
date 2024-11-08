@@ -1,0 +1,1 @@
+![](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Datasheets%20and%20Information/PiHat%20VMAC%203%20-%20Schematic%20(Release%203.014).png)
