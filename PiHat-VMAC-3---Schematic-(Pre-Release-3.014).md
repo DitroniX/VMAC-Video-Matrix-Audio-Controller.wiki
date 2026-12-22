@@ -1,1 +1,13 @@
-![](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/blob/main/Datasheets%20and%20Information/PiHat%20VMAC%203%20-%20Schematic%20(Release%203.014).png)
+# VMAC Video Matrix Audio Controller schematic diagrams
+
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+A schematic PDF is not currently available for these revisions.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| 3.014 | Not Available | Not Available |
+<!-- schematic-pdf-table:end -->
